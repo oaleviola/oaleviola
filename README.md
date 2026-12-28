@@ -18,14 +18,6 @@ Keeps people and their AIs on the same page. When a team works with Claude, Chat
 
 Infrastructure for professional content creators in Brazil: management, sales and content delivery on autopilot. Each creator gets an AI that sells and chats with fans in her own voice, while payments, access and delivery run on their own. More than 5,000 memberships sold and 170,000 messages exchanged so far.
 
-### [sayurname](https://sayurname.com)
-
-A GEO agency: it gets companies recommended when their customers ask ChatGPT, Gemini, Perplexity or Claude. We measure the four AIs every week, publish content every month and make the site easy for agents to find and use. It started as the work I did for MemberVIP, where 44% of sign-ups over 90 days came from ChatGPT.
-
-### [Arxi Global](https://arxiglobal.com) · cofounder
-
-International business, financial and wealth planning for companies and partners who want to grow beyond Brazil and protect what they have built. The ARXI agent runs the diagnosis, compares structures and scenarios, and connects the client to the specialists who execute.
-
 ---
 
 ## Writing
